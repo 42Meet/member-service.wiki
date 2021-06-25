@@ -31,10 +31,10 @@
 
 ### 기능 설계
 
-- 멤버 관련 조회: 현재 42meet 서비스를 이용하는 회원들의 정보(List\<Member\> / Member)
+``멤버 관련 조회``: 현재 42meet 서비스를 이용하는 회원들의 정보(List\<Member\> / Member)
 
-- 역할 조회: 회원의 권한정보
+``역할 조회``: 회원의 권한정보
 
-- 멤버(관리자) 등록: 회원이나 관리자를 등록(Role을 구분하기 위해서)
+``멤버(관리자) 등록``: 회원이나 관리자를 등록(Role을 구분하기 위해서)
 
-- Token Refresh: Access_token이 만료되었다면 refresh_token을 이용해서 새로운 access_token을 발급하는 기능 
+``Token Refresh``: Access_token이 만료되었다면 refresh_token을 이용해서 새로운 access_token을 발급하는 기능
