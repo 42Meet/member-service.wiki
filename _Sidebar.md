@@ -1,4 +1,4 @@
-## 📖 [42meet](https://github.com/42Meet/member-service/wiki) 
+## 👨‍👩‍👦‍👦 [42meet](https://github.com/42Meet/member-service/wiki) 
 
 ## 📝 Ground Rule 
 
@@ -20,3 +20,4 @@
 
 ## 🙆🏻‍♂️ Plan 
 
+## 💡 Trouble Shooting
