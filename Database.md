@@ -7,11 +7,18 @@ Member-Service DB 구조는 다음과 같다.
 ## MEMBER DB
 
 ``member_id``: 42meet Service를 사용하는 회원 id를 의미하고, 42 Oauth를 통해 인증된 사용자만 DB에 저장된다. 
+
 ``username``: 회원의 이름, 42Seoul 내에서 username(login)이 중복되는 일이 없으므로 unique한 값을 가진다.
+
 ``role``: 회원의 권한, USER_ROLE, ADMIN_ROLE이 존재하고 해당 column을 이용해서 지금 요청을 보낸 사용자의 권한 정보를 얻을 수 있다.
+
 ``image_url``: 회원의 사진 url로 42 API를 통해 받아온 img_url을 저장한다.
+
 ``email``: 회원의 email 정보, 42 API를 통해 받아온 email을 저장한다.
+
 ``refresh_token``: 처음 로그인했을 때 발급되는 refresh_token을 저장하고, access_token을 재발급 받을 때 사용한다.
+
+## 개선할 점
 
 지금의 Member Table은 현재 42meet service만을 위한 것이다.
 
