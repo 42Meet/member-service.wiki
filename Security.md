@@ -1,5 +1,5 @@
 
-> 기본적으로 42meet Project에서는 Security에 대해 ``3A 전략``을 채택하였습니다.
+기본적으로 42meet Project에서는 Security에 대해 ``3A 전략``을 채택하였습니다.
 
 
 ## Authentication
